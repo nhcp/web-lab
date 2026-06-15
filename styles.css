@@ -15,3 +15,12 @@ nav a {
   margin-right: 1rem;
   text-decoration: none;
 }
+
+[data-theme="dark"] {
+  background: #1a1a1a;
+  color: white;
+}
+
+[data-theme="dark"] header {
+  background: #000;
+}
